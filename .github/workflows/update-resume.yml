@@ -2,7 +2,7 @@ name: Update Resume PDF
 
 on:
   schedule:
-    - cron: '0 0 * * *' # Every 24 hours at midnight
+    - cron: '0 0 1 * *' # Every 24 hours at midnight
   workflow_dispatch: # Allow manual trigger
 
 jobs:
